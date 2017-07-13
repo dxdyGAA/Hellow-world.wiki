@@ -1,5 +1,5 @@
 
 # H1
 
-[ddd] (http://dxdy.ru/topic119541.html)
+[dd](http://dxdy.ru/topic119541.html)
 # H2
